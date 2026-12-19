@@ -1,5 +1,13 @@
 # AWS Bedrock Governance Demos
 
+> ⚠️ **SECURITY NOTICE — Team-Based RBAC demo, fix in progress.**
+> The `team-rbac-bedrock-chat-demo` has a reported authorization issue: in a
+> default deployment its per-team model and token-budget isolation can be
+> bypassed, because the caller's team is taken from the request body rather than
+> the authenticated API key. Do not rely on that demo's per-team separation
+> until this notice is removed. A fix is on the way. The other demo in this repo
+> is unaffected.
+
 > **Two independent demos showing different patterns for governing AI access at scale**
 
 This repository contains **two separate, independent demos** that solve different problems. Pick the one that matches your use case.
